@@ -1,0 +1,142 @@
+{
+  "_meta": {
+    "id": "link-examples",
+    "purpose": "Example link images for scaffolded levels (F1, F2, L1, L2). Shown only where scaffolding is 'examples'.",
+    "source": "self-made (authored for Okere)",
+    "license": "CC0-1.0",
+    "status": "DRAFT — owner must review before shipping",
+    "templateTokens": "{w}, {a}, {b} = word with article (e.g. 'an elephant', 'some cheese'); {A}, {B} = same, capitalised."
+  },
+  "pairs": [
+    {
+      "a": "elephant",
+      "b": "umbrella",
+      "example": "An elephant twirls a tiny pink umbrella with its trunk, tiptoeing through a rainstorm like a ballerina."
+    },
+    {
+      "a": "pizza",
+      "b": "volcano",
+      "example": "A volcano erupts, but instead of lava it oozes melted cheese. Pepperoni slices rain from the sky."
+    },
+    {
+      "a": "penguin",
+      "b": "trumpet",
+      "example": "A penguin in a tuxedo blasts a golden trumpet so loud its own feathers fly off. Encore!"
+    },
+    {
+      "a": "banana",
+      "b": "radio",
+      "example": "You twist a banana like a radio dial. It crackles, then blasts your favourite song. Dance, banana, dance."
+    },
+    {
+      "a": "goat",
+      "b": "laptop",
+      "example": "A goat is typing furiously on a laptop, then eats the keyboard when the email doesn't send."
+    },
+    {
+      "a": "cactus",
+      "b": "pillow",
+      "example": "You flop onto your pillow and it's a cactus. OUCH. Feel every single spike."
+    },
+    {
+      "a": "crocodile",
+      "b": "toothbrush",
+      "example": "A crocodile opens wide while you scrub its giant teeth with a toothbrush the size of a broom."
+    },
+    {
+      "a": "rocket",
+      "b": "pancake",
+      "example": "A rocket blasts off from a stack of pancakes, spraying syrup over the whole launch pad."
+    },
+    {
+      "a": "octopus",
+      "b": "guitar",
+      "example": "An octopus plays eight guitars at once. It's terrible. It's glorious. Picture the tangle."
+    },
+    {
+      "a": "yam",
+      "b": "crown",
+      "example": "A huge yam wears a glittering crown and sits on a throne, waving royally at the market."
+    },
+    {
+      "a": "kangaroo",
+      "b": "teapot",
+      "example": "A kangaroo pours steaming tea from a teapot tucked in its pouch. Hot! Hot! Hop! Hop!"
+    },
+    {
+      "a": "snowman",
+      "b": "sunglasses",
+      "example": "A snowman in giant sunglasses sunbathes on a beach, melting a little but looking very cool."
+    },
+    {
+      "a": "calabash",
+      "b": "football",
+      "example": "Someone kicks a calabash into the goal and it explodes into a shower of footballs."
+    },
+    {
+      "a": "owl",
+      "b": "bicycle",
+      "example": "A wide-eyed owl pedals a bicycle at midnight, hooting a bell made of feathers."
+    },
+    {
+      "a": "ladder",
+      "b": "cheese",
+      "example": "You climb a ladder made entirely of cheese. Every rung squishes. Smell it."
+    },
+    {
+      "a": "whale",
+      "b": "lamp",
+      "example": "A whale spouts light instead of water, like a giant lamp lighting up the whole ocean."
+    },
+    {
+      "a": "mango",
+      "b": "helicopter",
+      "example": "A juicy mango with spinning blades on top whirs into the air, dripping on everyone below."
+    },
+    {
+      "a": "tortoise",
+      "b": "skateboard",
+      "example": "A tortoise zooms past on a skateboard, shell sparking on the pavement. Fastest tortoise alive."
+    },
+    {
+      "a": "pirate",
+      "b": "cupcake",
+      "example": "A pirate uses a cupcake as a telescope, licking off the icing every time he spots land."
+    },
+    {
+      "a": "broom",
+      "b": "giraffe",
+      "example": "A giraffe sweeps the clouds with an enormous broom. Neck stretched, very house-proud."
+    },
+    {
+      "a": "drummer",
+      "b": "egg",
+      "example": "A drummer smashes out a solo on a row of eggs. Yolk everywhere. The crowd goes wild."
+    },
+    {
+      "a": "plantain",
+      "b": "rocket",
+      "example": "A plantain lands on the moon, peels itself, and plants a tiny flag. One small step for snack-kind."
+    }
+  ],
+  "visualize": [
+    "Picture {w} the size of a bus. Now make it bright purple.",
+    "Imagine {w} spinning in mid-air, sparkling and humming a tune.",
+    "See {w} right in front of your nose. Touch it. What does it feel like?",
+    "Picture {w} shrunk tiny and dancing on your palm. Hear its little footsteps.",
+    "Imagine {w} covered in glitter, glowing like a disco ball.",
+    "Smell {w}. Now picture a hundred of them falling from the sky."
+  ],
+  "link": [
+    "Picture {a} sneezing out {b}. Achoo! There it goes, flying across the room.",
+    "{B} bursts out of {a} like a jack-in-the-box. Boing!",
+    "{A} and {b} are slow-dancing. Badly. Everyone is staring.",
+    "{B} is riding {a} like a rodeo bull. Yee-haw!",
+    "{A} is wearing {b} as a hat. Very fashionable. Very wrong.",
+    "{A} gobbles up {b} in one giant bite. Crunch.",
+    "{A} and {b} crash into each other in slow motion. Hear the boom.",
+    "{A} juggles {b}, faster and faster, until it flies off into the sky.",
+    "{B} is tickling {a}, and it cannot stop giggling.",
+    "{A} is stuffed inside {b}, wriggling to get out. Squeeze!"
+  ]
+}

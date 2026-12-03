@@ -1,0 +1,119 @@
+{
+  "_meta": {
+    "id": "lessons",
+    "purpose": "Foundations (F1-F3) and Link intro lesson cards, swipeable, about 2 minutes each.",
+    "source": "self-made (authored for Okere)",
+    "license": "CC0-1.0",
+    "status": "DRAFT — owner must review before shipping"
+  },
+  "lessons": {
+    "F1": [
+      {
+        "title": "Hi, I'm Okere",
+        "body": "I hide thousands of nuts and find them again. My secret isn't a big brain. It's big pictures. Let me show you how I make them.",
+        "okere": "curious"
+      },
+      {
+        "title": "Words are slippery",
+        "body": "\"Banana\" is just six letters. Easy to drop. But a banana you can see, smell and squish? That one sticks around.",
+        "okere": "idle"
+      },
+      {
+        "title": "Turn up the senses",
+        "body": "See its colour. Feel its weight. Hear it. Smell it. Even a quick sniff makes a picture much easier to find again.",
+        "okere": "thinking"
+      },
+      {
+        "title": "Make it ridiculous",
+        "body": "Make it huge. Make it move. Make it glow, wobble or sing opera. Boring pictures fade. Silly ones don't.",
+        "okere": "happy"
+      },
+      {
+        "title": "Your turn",
+        "body": "I'll show you 5 words, one at a time. Picture each one as big and bold as you can, then tap \"Pictured it\". After a quick distraction, you'll name them back.",
+        "okere": "curious"
+      }
+    ],
+    "F2": [
+      {
+        "title": "Stick two things together",
+        "body": "One picture is good. Two pictures glued together is better. That's association: link a new thing to another thing so one pulls up the other.",
+        "okere": "curious"
+      },
+      {
+        "title": "Make them DO something",
+        "body": "A goat next to a laptop is forgettable. A goat furiously typing an angry email on a laptop? Unforgettable. Give your pair an action.",
+        "okere": "happy"
+      },
+      {
+        "title": "The weirder, the better",
+        "body": "Logical links blend into the crowd. Absurd ones stand out. If it makes you smirk, you're doing it right.",
+        "okere": "thinking"
+      },
+      {
+        "title": "Your picture wins",
+        "body": "I'll show you an example for each pair, but your own image is the one that counts. Borrow mine or build better. I won't be offended. Much.",
+        "okere": "idle"
+      },
+      {
+        "title": "Your turn",
+        "body": "5 pairs are coming up. Link each pair with a vivid, silly action. Later I'll show you the first word and you tell me its partner.",
+        "okere": "curious"
+      }
+    ],
+    "F3": [
+      {
+        "title": "Little boxes",
+        "body": "Twelve loose digits are a lot to juggle. Four neat little groups of three? Much friendlier. That's chunking.",
+        "okere": "curious"
+      },
+      {
+        "title": "Why it helps",
+        "body": "You can only hold a handful of things in your head at once. Chunking packs several small things into one bigger thing, so the handful holds more.",
+        "okere": "thinking"
+      },
+      {
+        "title": "Give chunks meaning",
+        "body": "\"1-9-8-4\" is four digits. \"1984\" is a year. \"247\" can be \"24/7\". The more a chunk means to you, the better it holds.",
+        "okere": "idle"
+      },
+      {
+        "title": "Try it both ways",
+        "body": "First you'll see a 12-digit number all in one go. Then a new one, split into chunks. Same length. Let's see which one you carry further.",
+        "okere": "curious"
+      },
+      {
+        "title": "No pressure",
+        "body": "This one's an experiment, not an exam. Whatever your score, you'll see exactly what chunking does for you.",
+        "okere": "encourage"
+      }
+    ],
+    "link-intro": [
+      {
+        "title": "The Link method",
+        "body": "You've built pairs. Now we build chains. Link the first item to the second, the second to the third, and so on. One long, ridiculous story.",
+        "okere": "curious"
+      },
+      {
+        "title": "How a chain works",
+        "body": "Elephant, umbrella, pizza. Picture an elephant twirling an umbrella. Then the umbrella flips inside out and rains pizza. Each picture hands you the next.",
+        "okere": "happy"
+      },
+      {
+        "title": "One link at a time",
+        "body": "Only connect neighbours. Focus on this item and the next one. Make that link strong, tap \"Pictured it\", then move on.",
+        "okere": "thinking"
+      },
+      {
+        "title": "Pulling the chain",
+        "body": "To recall, start at the first item and replay the scene. Each image tugs out the next. If a link snaps, we'll fix just that link, not the whole chain.",
+        "okere": "encourage"
+      },
+      {
+        "title": "Honest promise",
+        "body": "This won't make you a genius overnight. It will help you get faster at the techniques you train, one chain at a time. Ready?",
+        "okere": "proud"
+      }
+    ]
+  }
+}

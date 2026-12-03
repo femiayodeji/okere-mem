@@ -1,0 +1,152 @@
+{
+  "_note": "One entry per asset: id, type, purpose, source, license, status. Only CC0, CC-BY, OFL (fonts) or self-made/owner assets may be added; MIT is tolerated only for create-expo-app placeholders. Never invent a source. Validated by tools/validate-content/run.js.",
+  "assets": [
+    {
+      "id": "brand-sheet",
+      "type": "image",
+      "path": "assets/brand/okere-brand-sheet.png",
+      "purpose": "Style source of truth: app icon, logo and 10 Okere states (reference only, not production art)",
+      "source": "owner-generated",
+      "tool": "unknown — owner to fill in",
+      "date": "unknown — owner to fill in",
+      "license": "owner-proprietary",
+      "status": "approved-reference"
+    },
+    {
+      "id": "brand-palette",
+      "type": "image",
+      "path": "assets/brand/okere-palette.jpg",
+      "purpose": "Style source of truth: colour palette and tagline (reference only)",
+      "source": "owner-generated",
+      "tool": "unknown — owner to fill in",
+      "date": "unknown — owner to fill in",
+      "license": "owner-proprietary",
+      "status": "approved-reference"
+    },
+    {
+      "id": "font-nunito",
+      "type": "font",
+      "purpose": "UI typeface (rounded, friendly sans-serif)",
+      "source": "Nunito via npm package @expo-google-fonts/nunito@0.4.2 (Google Fonts); package code MIT, font files SIL OFL 1.1",
+      "license": "OFL-1.1",
+      "status": "approved"
+    },
+    {
+      "id": "expo-icon",
+      "type": "image",
+      "path": "assets/icon.png",
+      "purpose": "App icon (to be replaced with Okere on a royal-blue rounded square)",
+      "source": "create-expo-app default template",
+      "license": "MIT",
+      "status": "placeholder"
+    },
+    {
+      "id": "expo-android-icon-background",
+      "type": "image",
+      "path": "assets/android-icon-background.png",
+      "purpose": "Android adaptive icon background layer",
+      "source": "create-expo-app default template",
+      "license": "MIT",
+      "status": "placeholder"
+    },
+    {
+      "id": "expo-android-icon-foreground",
+      "type": "image",
+      "path": "assets/android-icon-foreground.png",
+      "purpose": "Android adaptive icon foreground layer",
+      "source": "create-expo-app default template",
+      "license": "MIT",
+      "status": "placeholder"
+    },
+    {
+      "id": "expo-android-icon-monochrome",
+      "type": "image",
+      "path": "assets/android-icon-monochrome.png",
+      "purpose": "Android themed (monochrome) icon",
+      "source": "create-expo-app default template",
+      "license": "MIT",
+      "status": "placeholder"
+    },
+    {
+      "id": "expo-favicon",
+      "type": "image",
+      "path": "assets/favicon.png",
+      "purpose": "Web favicon",
+      "source": "create-expo-app default template",
+      "license": "MIT",
+      "status": "placeholder"
+    },
+    {
+      "id": "expo-splash-icon",
+      "type": "image",
+      "path": "assets/splash-icon.png",
+      "purpose": "Splash screen icon",
+      "source": "create-expo-app default template",
+      "license": "MIT",
+      "status": "placeholder"
+    },
+    {
+      "id": "content-words-practical",
+      "type": "content",
+      "path": "src/content/data/words-practical.json",
+      "purpose": "Practical-track word pool (concrete, picturable nouns, by category)",
+      "source": "self-made (authored by Okere content agent; no external dataset)",
+      "license": "CC0-1.0",
+      "status": "draft — owner to review first batch"
+    },
+    {
+      "id": "content-words-sport",
+      "type": "content",
+      "path": "src/content/data/words-sport.json",
+      "purpose": "Sport-track word pool (random-words discipline)",
+      "source": "self-made (authored by Okere content agent; no external dataset)",
+      "license": "CC0-1.0",
+      "status": "draft — owner to review first batch"
+    },
+    {
+      "id": "content-confusables",
+      "type": "content",
+      "path": "src/content/data/confusables.json",
+      "purpose": "Look-alike / sound-alike groups for L5 distractors and error classification",
+      "source": "self-made (authored by Okere content agent)",
+      "license": "CC0-1.0",
+      "status": "draft — owner to review first batch"
+    },
+    {
+      "id": "content-levels",
+      "type": "content",
+      "path": "src/content/data/levels.json",
+      "purpose": "Level table for Foundations F1–F3 and Link L1–L6",
+      "source": "self-made (from the CLAUDE.md level table)",
+      "license": "CC0-1.0",
+      "status": "draft"
+    },
+    {
+      "id": "content-examples",
+      "type": "content",
+      "path": "src/content/data/examples.json",
+      "purpose": "Example link images and templates for scaffolded levels (F1, F2, L1, L2)",
+      "source": "self-made (authored by Okere content agent)",
+      "license": "CC0-1.0",
+      "status": "draft — owner must review before shipping"
+    },
+    {
+      "id": "content-lessons",
+      "type": "content",
+      "path": "src/content/data/lessons.json",
+      "purpose": "Lesson cards: Foundations F1–F3 and Link intro",
+      "source": "self-made (authored by Okere content agent)",
+      "license": "CC0-1.0",
+      "status": "draft — owner must review before shipping"
+    },
+    {
+      "id": "content-copy",
+      "type": "content",
+      "path": "src/content/data/copy.json",
+      "purpose": "Okere reaction lines and local notification lines",
+      "source": "self-made (authored by Okere content agent)",
+      "license": "CC0-1.0",
+      "status": "draft — owner must review before shipping"
+    }
+  ]
+}

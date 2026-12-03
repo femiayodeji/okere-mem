@@ -1,0 +1,110 @@
+[
+  {
+    "id": "found-F1",
+    "technique": "foundations",
+    "title": "Visualization",
+    "chainLength": 5,
+    "recall": "ordered",
+    "scaffolding": "examples",
+    "distractors": false,
+    "speedTargetSecPerItem": null,
+    "gates": ["acquired", "retained"],
+    "minViewMs": 3000
+  },
+  {
+    "id": "found-F2",
+    "technique": "foundations",
+    "title": "Association",
+    "chainLength": 5,
+    "recall": "cued",
+    "scaffolding": "examples",
+    "distractors": false,
+    "speedTargetSecPerItem": null,
+    "gates": ["acquired", "retained"],
+    "minViewMs": 3000
+  },
+  {
+    "id": "found-F3",
+    "technique": "foundations",
+    "title": "Chunking",
+    "chainLength": 12,
+    "recall": "ordered",
+    "scaffolding": "examples",
+    "distractors": false,
+    "speedTargetSecPerItem": null,
+    "gates": ["acquired", "retained"],
+    "minViewMs": 6000
+  },
+  {
+    "id": "link-L1",
+    "technique": "link",
+    "title": "First links",
+    "chainLength": 5,
+    "recall": "cued",
+    "scaffolding": "examples",
+    "distractors": false,
+    "speedTargetSecPerItem": null,
+    "gates": ["acquired", "retained", "fluent"],
+    "minViewMs": 4000
+  },
+  {
+    "id": "link-L2",
+    "technique": "link",
+    "title": "Your first chain",
+    "chainLength": 5,
+    "recall": "ordered",
+    "scaffolding": "examples",
+    "distractors": false,
+    "speedTargetSecPerItem": null,
+    "gates": ["acquired", "retained", "fluent"],
+    "minViewMs": 4000
+  },
+  {
+    "id": "link-L3",
+    "technique": "link",
+    "title": "Longer chain",
+    "chainLength": 8,
+    "recall": "ordered",
+    "scaffolding": "hints-on-request",
+    "distractors": false,
+    "speedTargetSecPerItem": null,
+    "gates": ["acquired", "retained", "fluent"],
+    "minViewMs": 3500
+  },
+  {
+    "id": "link-L4",
+    "technique": "link",
+    "title": "Both directions",
+    "chainLength": 12,
+    "recall": "forward-backward",
+    "scaffolding": "hints-on-request",
+    "distractors": false,
+    "speedTargetSecPerItem": null,
+    "gates": ["acquired", "retained", "fluent"],
+    "minViewMs": 3000
+  },
+  {
+    "id": "link-L5",
+    "technique": "link",
+    "title": "Tricky twins",
+    "chainLength": [15, 20],
+    "recall": "ordered",
+    "scaffolding": "none",
+    "distractors": true,
+    "speedTargetSecPerItem": null,
+    "gates": ["acquired", "retained", "fluent"],
+    "minViewMs": 2500
+  },
+  {
+    "id": "link-L6",
+    "technique": "link",
+    "title": "Speed chain",
+    "chainLength": 20,
+    "recall": "ordered",
+    "scaffolding": "none",
+    "distractors": false,
+    "speedTargetSecPerItem": 5,
+    "gates": ["acquired", "retained", "fluent"],
+    "minViewMs": 2000
+  }
+]

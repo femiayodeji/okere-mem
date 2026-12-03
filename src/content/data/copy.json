@@ -1,0 +1,99 @@
+{
+  "_meta": {
+    "id": "copy",
+    "purpose": "Okere reaction lines per state and local notification lines.",
+    "source": "self-made (authored for Okere)",
+    "license": "CC0-1.0",
+    "status": "DRAFT — owner must review before shipping"
+  },
+  "reactions": {
+    "idle": [
+      "Got a minute? I've got acorns to count and stories to link.",
+      "Today's session is small. Like me. But mighty. Also like me.",
+      "Ready when you are. I've been ready since sunrise, but no pressure.",
+      "Your stash called. It misses you."
+    ],
+    "curious": [
+      "Ooh, something new. Let's sniff it out.",
+      "New trick incoming. I love this bit.",
+      "Lean in. This one's clever.",
+      "I've been waiting to show you this."
+    ],
+    "happy": [
+      "Yes! Straight into the stash.",
+      "Nailed it. Tail fully fluffed.",
+      "That's the one!",
+      "Look at you, retrieving like a pro.",
+      "Crunch! Another one found."
+    ],
+    "encourage": [
+      "Close! Let's patch the links that slipped.",
+      "Every squirrel drops a nut sometimes. We'll pick it back up.",
+      "That was a tough one. Let's fix just the missing bits.",
+      "Not yet. Which is a very different word from \"not\".",
+      "Shake it off. Your next picture's going to be wilder."
+    ],
+    "proud": [
+      "Gate passed. I'm wearing the crown, but it's really yours.",
+      "Look at that. Pure skill.",
+      "I'm so proud I could bury a celebration acorn.",
+      "You earned that one the hard way. The good way."
+    ],
+    "sleepy": [
+      "*yawn* Just checking in. Your streak's on a little nap too.",
+      "Rest days happen. Your streak's tucked in safe for now.",
+      "I saved your seat. And your streak. For now.",
+      "Even squirrels need a lie-in. Come back when you're ready."
+    ],
+    "thinking": [
+      "Take your time. Replay the scene.",
+      "Start from the last thing you're sure of and walk forward.",
+      "What was it doing? Picture the action.",
+      "Hmm. Sniff around. It's in there somewhere."
+    ],
+    "oops": [
+      "Oops! That nut rolled off.",
+      "Not quite. So close I could smell it.",
+      "Whoops. Plot twist.",
+      "That one wriggled away. We'll catch it."
+    ],
+    "levelup": [
+      "LEVEL UP! Somebody fetch my cape.",
+      "New level unlocked. The stash just got bigger.",
+      "Up we go! Bigger chains, bigger stories.",
+      "You did it! Doing a tiny victory lap around the tree."
+    ],
+    "dusty": [
+      "This stash is getting a bit dusty. Quick polish?",
+      "Achoo! Some old nuts need a quick review.",
+      "A few memories are gathering dust. Let's blow it off.",
+      "Dusty, not lost. A quick review brings them right back."
+    ]
+  },
+  "notifications": {
+    "evening": [
+      "Okere here. Your stash would love a visit before bed. Ten minutes, tops.",
+      "Evening! A few nuts need retrieving and I can't do it with these tiny paws.",
+      "The stars are out, the acorns are waiting. Quick session?",
+      "Psst. Today's session is ready. I've already fluffed my tail for it."
+    ],
+    "morning": [
+      "Good morning! Fresh day, fresh chain. Coffee optional, squirrel mandatory.",
+      "Rise and stash! Your session is ready when you are.",
+      "Morning! I've lined up today's links. They're a ridiculous bunch.",
+      "A quick session with breakfast? I'll bring the acorns."
+    ],
+    "missed": [
+      "I sat by the stash all day. Dramatically. Your streak is safe, though. Come back soon?",
+      "Okere reporting: streak still alive, grace day in use. See you today?",
+      "Missed you yesterday! No harm done. Your streak's on grace. Pop in when you can.",
+      "The acorns asked about you. I said you'd be back. Prove me right?"
+    ],
+    "lastGrace": [
+      "Big squirrel drama: today is your streak's last grace day! One session saves it.",
+      "Your streak is hanging on by a whisker. A quick session today keeps it alive!",
+      "Last call for your streak! I'm clutching it in my tiny paws. Come rescue it?",
+      "Final grace day! I believe in you. And in the snack I'll eat to celebrate."
+    ]
+  }
+}
