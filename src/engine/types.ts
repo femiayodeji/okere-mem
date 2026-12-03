@@ -86,6 +86,8 @@ export interface GateProgress {
   fluent: GateStatus;
   acquiredAt: string | null; // ISO timestamp
   acquiredDate: LocalDate | null;
+  /** Added by engine: last gate attempt that failed (drives 'remediate' practice). Cleared on pass. */
+  lastFailedGate?: GateId | null;
 }
 
 // ---------- Spaced review ----------
