@@ -1,5 +1,5 @@
 import { createContext, useContext, type ReactNode } from 'react';
-import { ScrollView, StyleSheet, View, type ViewStyle, type StyleProp } from 'react-native';
+import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View, type ViewStyle, type StyleProp } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { colors, space } from './theme';
 
@@ -13,11 +13,14 @@ type Props = {
 
 /** True inside a flow that draws its own top bar (session), so screens skip the top inset. */
 export const InFlow = createContext(false);
+/** True inside the tab navigator: the tab bar already clears the system navigation, so screens skip the bottom inset. */
+export const InTabs = createContext(false);
 
 /** Calm page shell: content area plus an optional pinned footer for the primary action. */
 export function Screen({ children, scroll, footer, style, edges }: Props) {
   const inFlow = useContext(InFlow);
-  const e = edges ?? (inFlow ? ['bottom'] : ['top', 'bottom']);
+  const inTabs = useContext(InTabs);
+  const e = edges ?? (inFlow ? ['bottom'] : inTabs ? ['top'] : ['top', 'bottom']);
   const body = scroll ? (
     <ScrollView contentContainerStyle={[styles.content, style]} keyboardShouldPersistTaps="handled">
       {children}
@@ -27,8 +30,10 @@ export function Screen({ children, scroll, footer, style, edges }: Props) {
   );
   return (
     <SafeAreaView style={styles.root} edges={e}>
-      {body}
-      {footer ? <View style={styles.footer}>{footer}</View> : null}
+      <KeyboardAvoidingView style={styles.flex} behavior="padding">
+        {body}
+        {footer ? <View style={styles.footer}>{footer}</View> : null}
+      </KeyboardAvoidingView>
     </SafeAreaView>
   );
 }
