@@ -2,11 +2,13 @@ import { useCallback, useMemo, useState } from 'react';
 import { scoreRecall, type AttemptResult } from '@/engine';
 import { encodeCards, recallPrompts, remediation, type DrillSpec, type EncodeCard, type Prompt } from './model';
 import { EncodeView } from './EncodeView';
+import { BriefView } from './BriefView';
 import { DistractionView } from './DistractionView';
 import { RecallView, type RecallOutput } from './RecallView';
 import { FeedbackView } from './FeedbackView';
 
 type Phase =
+  | { k: 'brief' }
   | { k: 'encode' }
   | { k: 'distract' }
   | { k: 'recall' }
@@ -22,7 +24,8 @@ type Phase =
 export function DrillFlow({ spec, onComplete }: { spec: DrillSpec; onComplete: (r: AttemptResult) => void }) {
   const cards = useMemo(() => encodeCards(spec), [spec]);
   const prompts = useMemo(() => recallPrompts(spec), [spec]);
-  const [phase, setPhase] = useState<Phase>(spec.encode ? { k: 'encode' } : { k: 'recall' });
+  const firstPhase: Phase = spec.encode ? { k: 'encode' } : { k: 'recall' };
+  const [phase, setPhase] = useState<Phase>(spec.mode === 'baseline' ? firstPhase : { k: 'brief' });
   const [result, setResult] = useState<AttemptResult | null>(null);
 
   const afterEncode = useCallback(
@@ -40,6 +43,8 @@ export function DrillFlow({ spec, onComplete }: { spec: DrillSpec; onComplete: (
     );
 
   switch (phase.k) {
+    case 'brief':
+      return <BriefView spec={spec} onStart={() => setPhase(firstPhase)} />;
     case 'encode':
       return (
         <EncodeView key="enc" cards={cards} minViewMs={spec.minViewMs} scaffolding={spec.scaffolding} plain={spec.mode === 'baseline'} onDone={afterEncode} />

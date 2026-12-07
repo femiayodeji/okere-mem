@@ -55,11 +55,11 @@ export function EncodeView({
       }
     >
       <ProgressBar value={(i + 1) / cards.length} color={colors.lightBlue} />
-      <Text variant="small">
-        {i + 1} of {cards.length}
+      <Text variant="small" style={styles.kicker}>
+        MEMORISE · {i + 1} of {cards.length}
       </Text>
       <View style={styles.center}>
-        <Text variant="small" style={styles.instr}>{instruction}</Text>
+        <Text style={styles.instr}>{instruction}</Text>
         <Enter key={i} style={styles.center}>
           {card.from && (
             <>
@@ -90,7 +90,8 @@ export function EncodeView({
 
 const styles = StyleSheet.create({
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: space.sm },
-  instr: { textAlign: 'center' },
+  instr: { textAlign: 'center', color: colors.navy },
+  kicker: { letterSpacing: 1.5, color: colors.orange },
   from: { color: colors.navySoft },
   word: { textAlign: 'center', color: colors.orange },
   example: { alignSelf: 'stretch', backgroundColor: colors.lightBlueSoft, borderColor: colors.lightBlueSoft },

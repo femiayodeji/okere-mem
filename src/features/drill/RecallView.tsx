@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { Keyboard } from 'react-native';
 import { Platform, StyleSheet, TextInput, View, type TextInputInstance } from 'react-native';
 import { Button, ComboMeter, Okere, Pop, ProgressBar, Screen, Shake, Text, colors, fonts, radius, space, useFeedback } from '@/ui';
 import { normalize, type Prompt } from './model';
@@ -26,6 +27,15 @@ export function RecallView({
   const start = useRef(Date.now());
   const itemStart = useRef(Date.now());
   const input = useRef<TextInputInstance>(null);
+  const [kb, setKb] = useState(false);
+  useEffect(() => {
+    const a = Keyboard.addListener('keyboardDidShow', () => setKb(true));
+    const b = Keyboard.addListener('keyboardDidHide', () => setKb(false));
+    return () => {
+      a.remove();
+      b.remove();
+    };
+  }, []);
 
   useEffect(() => {
     if (!speedTargetSec) return;
@@ -82,7 +92,7 @@ export function RecallView({
       </View>
       <View style={styles.center}>
         <Pop trigger={combo}>
-          <Okere state={lastCorrect === null ? 'thinking' : lastCorrect ? 'happy' : 'oops'} size={96} />
+          <Okere state={lastCorrect === null ? 'thinking' : lastCorrect ? 'happy' : 'oops'} size={kb ? 64 : 110} />
         </Pop>
         <Text variant="heading" style={{ textAlign: 'center' }}>{p.label}</Text>
         {p.cue && <Text variant="hero" style={{ color: colors.orange, textAlign: 'center' }}>{p.cue}</Text>}
@@ -120,7 +130,7 @@ export function RecallView({
 
 const styles = StyleSheet.create({
   top: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
-  center: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: space.sm },
+  center: { flex: 1, alignItems: 'center', justifyContent: 'flex-end', gap: space.sm, paddingBottom: space.sm },
   input: {
     alignSelf: 'stretch',
     textAlign: 'center',
