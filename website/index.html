@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Okere: train your memory, have fun</title>
+  <meta name="description" content="A daily memory training game. Learn real memory techniques with Okere the squirrel, prove you've mastered them, and keep them sharp. Free for Android. No accounts, no ads, fully offline.">
+  <meta name="theme-color" content="#FBFCFE">
+  <meta name="color-scheme" content="light">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Okere: Train your memory. Have fun.">
+  <meta property="og:description" content="A fun memory training game, powered by the little squirrel's big stash. Free for Android.">
+  <meta property="og:image" content="https://okere.vercel.app/assets/og.jpg">
+  <meta property="og:url" content="https://okere.vercel.app/">
+  <link rel="canonical" href="https://okere.vercel.app/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Okere logo, with a golden acorn for the O, next to Okere the squirrel wearing a crown">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400..900&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Okere, back to top">
+        <img src="/assets/favicon-32.png" width="32" height="32" alt="">
+        <span>Okere</span>
+      </a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#how">How it works</a>
+        <a href="#techniques">Techniques</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#install">Install</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-small" href="#install" data-apk>Download</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-art">
+          <picture>
+            <source type="image/webp" srcset="/assets/okere-hero.webp">
+            <img class="hero-okere" src="/assets/okere-hero.png" width="560" height="567" alt="Okere, a round orange squirrel, hugging a golden acorn" fetchpriority="high">
+          </picture>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">A daily memory training game</p>
+          <h1 id="hero-title">Train your memory.<br><span class="accent">Have fun.</span></h1>
+          <p class="lede">Learn the techniques memory champions use, one short session a day. Okere the squirrel stashes what you learn and helps you find it again.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#install" data-apk>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Download for Android
+            </a>
+            <p class="release-note">Free &middot; v1.0.0 &middot; Android 7.0+ &middot; ~40&nbsp;MB</p>
+            <p class="platform-note" id="platform-note" hidden></p>
+            <p class="cta-sub">Not on the Play Store yet. <a href="#install">Install takes a minute</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 id="how-title">How it works</h2>
+        <ol class="steps">
+          <li class="step">
+            <picture>
+              <source type="image/webp" srcset="/assets/okere-curious.webp">
+              <img src="/assets/okere-curious.png" width="260" height="268" alt="" loading="lazy" decoding="async">
+            </picture>
+            <div>
+              <h3><span class="num" aria-hidden="true">1</span>Learn a technique</h3>
+              <p>Short swipeable lessons, then a drill. Picture it, link it, recall it.</p>
+            </div>
+          </li>
+          <li class="step">
+            <picture>
+              <source type="image/webp" srcset="/assets/okere-thinking.webp">
+              <img src="/assets/okere-thinking.png" width="260" height="246" alt="" loading="lazy" decoding="async">
+            </picture>
+            <div>
+              <h3><span class="num" aria-hidden="true">2</span>Stash it</h3>
+              <p>Everything you memorize goes into your stash. Okere brings it back for review right before it fades.</p>
+            </div>
+          </li>
+          <li class="step">
+            <picture>
+              <source type="image/webp" srcset="/assets/okere-proud.webp">
+              <img src="/assets/okere-proud.png" width="260" height="305" alt="" loading="lazy" decoding="async">
+            </picture>
+            <div>
+              <h3><span class="num" aria-hidden="true">3</span>Prove you've mastered it</h3>
+              <p>Pass three gates to level up: right after learning, a day later, and at speed.</p>
+            </div>
+          </li>
+        </ol>
+
+        <ul class="features" aria-label="Also included">
+          <li>10&ndash;15 minutes a day</li>
+          <li>Streaks with grace days</li>
+          <li>Adapts to you</li>
+          <li>Acorns and ranks</li>
+          <li>Reminders</li>
+          <li>Works offline</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Moods -->
+    <section class="section moods" aria-labelledby="moods-title">
+      <div class="wrap">
+        <h2 id="moods-title">Meet Okere</h2>
+        <p class="section-lede"><em>Okere</em> means &ldquo;squirrel&rdquo; in Yoruba. A squirrel stashes thousands of nuts and finds them again. So will you.</p>
+        <ul class="mood-grid">
+          <li><figure><picture><source type="image/webp" srcset="/assets/okere-curious.webp"><img src="/assets/okere-curious.png" width="260" height="268" alt="Okere peering through a magnifying glass" loading="lazy" decoding="async"></picture><figcaption><strong>Curious</strong>Ooh, a new technique.</figcaption></figure></li>
+          <li><figure><picture><source type="image/webp" srcset="/assets/okere-happy.webp"><img src="/assets/okere-happy.png" width="260" height="242" alt="Okere beaming" loading="lazy" decoding="async"></picture><figcaption><strong>Happy</strong>Got it in one!</figcaption></figure></li>
+          <li><figure><picture><source type="image/webp" srcset="/assets/okere-thinking.webp"><img src="/assets/okere-thinking.png" width="260" height="246" alt="Okere thinking, paw on chin" loading="lazy" decoding="async"></picture><figcaption><strong>Thinking</strong>What came after the kettle?</figcaption></figure></li>
+          <li><figure><picture><source type="image/webp" srcset="/assets/okere-oops.webp"><img src="/assets/okere-oops.png" width="260" height="253" alt="Okere looking sheepish" loading="lazy" decoding="async"></picture><figcaption><strong>Oops</strong>Close. Let's try that one again.</figcaption></figure></li>
+          <li><figure><picture><source type="image/webp" srcset="/assets/okere-levelup.webp"><img src="/assets/okere-levelup.png" width="260" height="221" alt="Okere in a cape with arms raised" loading="lazy" decoding="async"></picture><figcaption><strong>Level up</strong>Gate passed. Onward!</figcaption></figure></li>
+          <li><figure><picture><source type="image/webp" srcset="/assets/okere-dusty.webp"><img src="/assets/okere-dusty.png" width="260" height="212" alt="Okere beside a dusty pile of acorns" loading="lazy" decoding="async"></picture><figcaption><strong>Dusty stash</strong>Time for a quick review.</figcaption></figure></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Techniques -->
+    <section class="section section-tint" id="techniques" aria-labelledby="techniques-title">
+      <div class="wrap narrow">
+        <h2 id="techniques-title">Real techniques, real mastery</h2>
+        <p class="section-lede">No brain-teaser filler. You learn the methods memory athletes use, and you only move on once you've proven you can use them.</p>
+
+        <ol class="tree">
+          <li class="tree-live">
+            <div><h3>Foundations</h3><p>Visualization, association and chunking.</p></div>
+            <span class="tag tag-live">Available</span>
+          </li>
+          <li class="tree-live">
+            <div><h3>Link method</h3><p>Chain a list together with vivid, absurd images. Six levels, from 5 pairs to 20 items at speed.</p></div>
+            <span class="tag tag-live">Available</span>
+          </li>
+          <li><div><h3>Peg systems</h3><p>Rhyme and shape pegs.</p></div><span class="tag">Coming later</span></li>
+          <li><div><h3>Major system</h3><p>Turn numbers into sounds, then words.</p></div><span class="tag">Coming later</span></li>
+          <li><div><h3>Memory palace</h3><p>Place things along a route you know.</p></div><span class="tag">Coming later</span></li>
+          <li><div><h3>PAO</h3><p>Person, action, object for numbers and cards.</p></div><span class="tag">Coming later</span></li>
+        </ol>
+
+        <h3 class="sub-title">Three gates per level</h3>
+        <ul class="gates">
+          <li><span class="gate-badge" aria-hidden="true">1</span><div><strong>Acquired</strong><p>Pass a test right after you learn.</p></div></li>
+          <li><span class="gate-badge" aria-hidden="true">2</span><div><strong>Retained</strong><p>Recall it a day later, without peeking.</p></div></li>
+          <li><span class="gate-badge" aria-hidden="true">3</span><div><strong>Fluent</strong><p>Do it again on another day, against the clock.</p></div></li>
+        </ul>
+
+        <div class="note">
+          <p><strong>You set the bar.</strong> Pick a success target from 70% to 100% (80% by default). Drills adapt so you hit it about that often, and gates use it as the pass mark.</p>
+          <p><strong>Honest about results.</strong> You'll get better and faster at the techniques you train. A baseline test at the start shows your lift.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="section" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <h2 id="privacy-title">Private and offline</h2>
+        <p class="section-lede">No account. No server. No internet needed. Everything stays on your phone.</p>
+        <ul class="points">
+          <li>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/><path d="M4 4l16 16"/></svg>
+            <div><h3>No account needed</h3><p>No sign-up, email or password.</p></div>
+          </li>
+          <li>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5.5 12a10 10 0 0 1 13 0"/><path d="M9 15.5a5 5 0 0 1 6 0"/><path d="M3 3l18 18"/></svg>
+            <div><h3>Fully offline</h3><p>Every drill is generated on your phone. Play on a plane, underground, anywhere.</p></div>
+          </li>
+          <li>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg>
+            <div><h3>Your progress stays with you</h3><p>Streak, stash, acorns and scores are stored on your phone, not on a server.</p></div>
+          </li>
+          <li>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg>
+            <div><h3>No ads, no tracking</h3><p>No analytics, no ads, no paid streak saves.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Install -->
+    <section class="section section-tint" id="install" aria-labelledby="install-title">
+      <div class="wrap narrow">
+        <h2 id="install-title">Install on Android</h2>
+        <p class="section-lede">Five quick steps, about a minute.</p>
+
+        <ol class="guide">
+          <li>
+            <h3>Download</h3>
+            <p>Tap <a href="#install" data-apk>Download for Android</a>. If Chrome warns you, tap <strong>Download anyway</strong>.</p>
+          </li>
+          <li>
+            <h3>Allow the install</h3>
+            <p>When asked, tap <strong>Settings</strong> and turn on <strong>Allow from this source</strong>.</p>
+            <p class="hint">Not asked? Settings &rsaquo; Apps &rsaquo; Special app access &rsaquo; Install unknown apps.</p>
+          </li>
+          <li>
+            <h3>Install</h3>
+            <p>Open <strong>okere.apk</strong> from Downloads and tap <strong>Install</strong>.</p>
+          </li>
+          <li>
+            <h3>Play Protect warning?</h3>
+            <p>Tap <strong>More details</strong> &rsaquo; <strong>Install anyway</strong>.</p>
+          </li>
+          <li>
+            <h3>Open Okere</h3>
+            <p>Meet Okere, set your target and reminder, take the one-minute baseline. You're in.</p>
+          </li>
+        </ol>
+
+        <div class="note">
+          <p><strong>Needs</strong> Android 7.0+ on a 64-bit phone.</p>
+          <p><strong>Updating?</strong> Install the new APK over the old one. Your progress stays.</p>
+          <p><strong>Stay safe:</strong> download only from this site or GitHub.</p>
+        </div>
+        <p class="center"><a class="btn btn-primary" href="#install" data-apk>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download for Android</a></p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <h2 id="faq-title">Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Is Okere free?</summary>
+            <p>Yes. No ads, no purchases, no subscription.</p>
+          </details>
+          <details>
+            <summary>How long does it take each day?</summary>
+            <p>About 10 to 15 minutes: a quick review of your stash, then a lesson or drill.</p>
+          </details>
+          <details>
+            <summary>What if I miss a day?</summary>
+            <p>Your streak survives two missed days in a row. Miss a third and it restarts. Your stash just gets a little dusty. Nothing is taken away.</p>
+          </details>
+          <details>
+            <summary>Who is it for?</summary>
+            <p>Teens and adults. Play solo, at your own pace. No leaderboards.</p>
+          </details>
+          <details>
+            <summary>Is there an iPhone version?</summary>
+            <p>Not yet. Android only for now.</p>
+          </details>
+          <details>
+            <summary>Why not the Play Store?</summary>
+            <p>Not yet. For now you install the file directly, so Android asks permission and may show a warning.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <picture>
+        <source type="image/webp" srcset="/assets/okere-sleepy.webp">
+        <img src="/assets/okere-sleepy.png" width="260" height="243" alt="" class="footer-okere" loading="lazy" decoding="async">
+      </picture>
+      <p class="footer-tag">Rest up. Your stash will be here tomorrow.</p>
+      <p class="footer-links">
+        <a href="https://github.com/femiayodeji/okere-mem" target="_blank" rel="noopener">GitHub</a>
+        <span aria-hidden="true">&middot;</span>
+        Made by <a href="https://femiayodeji.github.io/" target="_blank" rel="noopener">oluwainstincts</a>
+      </p>
+      <p class="fine">&copy; <span id="year">2026</span> Okere. MIT licensed.</p>
+    </div>
+  </footer>
+</body>
+</html>
