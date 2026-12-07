@@ -1,6 +1,6 @@
 The MIT License (MIT)
 
-Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+Copyright (c) 2026 femiayodeji
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,19 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+Brand assets are NOT covered by the MIT license above.
+
+The Okere name, character, logo and artwork are Copyright (c) 2026 femiayodeji,
+all rights reserved. This includes:
+
+  - assets/brand/
+  - assets/okere/
+  - assets/icon.png, assets/favicon.png, assets/splash-icon.png
+  - assets/android-icon-*.png
+  - brand_sheet.png, brand_colors.jpg
+
+Learning content in src/content/data/ is CC0-1.0. Third-party assets keep
+their own licenses, as recorded in assets/manifest.json.
