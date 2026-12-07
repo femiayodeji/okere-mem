@@ -41,7 +41,8 @@
           "backgroundColor": "#FBFCFE",
           "resizeMode": "contain"
         }
-      ]
+      ],
+      "./plugins/withNavigationBar"
     ],
     "scheme": "okere",
     "newArchEnabled": true
