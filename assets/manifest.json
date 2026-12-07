@@ -1,5 +1,5 @@
 {
-  "_note": "One entry per asset: id, type, purpose, source, license, status. Only CC0, CC-BY, OFL (fonts) or self-made/owner assets may be added; MIT is tolerated only for create-expo-app placeholders. Never invent a source. Validated by tools/validate-content/run.js.",
+  "_note": "One entry per asset: id, type, purpose, source, license, status. Only CC0, CC-BY, OFL (fonts) or self-made/owner assets may be added; MIT is tolerated only for create-expo-app placeholders. Never invent a source. Validated by tools/validate-content/run.js. \"owner-proprietary\" marks assets made by the project owner (brand sheet and anything derived or drawn for the project); they are released with the repository under its MIT license.",
   "assets": [
     {
       "id": "brand-sheet",
