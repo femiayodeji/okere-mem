@@ -4,7 +4,7 @@ import { router } from 'expo-router';
 import { useApp } from '@/features/store';
 import { requestReminderPermission, scheduleReminders } from '@/features/reminders';
 import { ReminderRow } from '@/features/settings/ReminderRow';
-import { Button, Card, Enter, Okere, Screen, Stepper, Text, space } from '@/ui';
+import { Button, Card, Enter, Logo, Okere, Screen, Stepper, Text, space } from '@/ui';
 
 type Step = 'hello' | 'target' | 'reminders' | 'baseline';
 
@@ -25,8 +25,9 @@ export default function Onboarding() {
     return (
       <Screen footer={<Button label="Nice to meet you" onPress={() => setStep('target')} />}>
         <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', gap: space.md }}>
-          <Enter><Okere state="idle" size={200} /></Enter>
-          <Text variant="hero">I'm Okere.</Text>
+          <Logo width={240} />
+          <Enter><Okere state="idle" size={190} /></Enter>
+          <Text variant="title">Hi, I'm Okere.</Text>
           <Text style={{ textAlign: 'center' }}>
             I stash thousands of nuts and find every one. I'll teach you the tricks memory champions use, one small daily session at a time.
           </Text>

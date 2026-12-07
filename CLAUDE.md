@@ -216,6 +216,7 @@ Reference files (owner-generated; record tool and date in the manifest): `/asset
 - The brand sheet is a flat image. It cannot be animated as is. Production needs each state as **separate layers or clean vector/sprites** (body, tail, head, eyes, mouth, arms, props) so code can animate blinks, bounces and expression swaps.
 - This step needs a human (the owner or a designer). Agents must not auto-trace or redraw the character, because that will drift off-model. Agents may build the animation system against placeholder sprites and swap in the final art later.
 - Keep the same character across all states (same proportions, colors, tail shape). Anything new must match the brand sheet.
+- **Interim art (owner-approved 2026-12-03):** the 10 state sprites, app icon, logo and splash are cropped straight from the brand sheet by `tools/brand/extract.py` (crop + background removal, no redrawing). They animate as whole sprites (bob, breathe, tilt, hop, shake). Replace with layered art when it exists.
 
 ## Technical defaults (change if you prefer, but record the decision here)
 

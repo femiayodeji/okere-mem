@@ -32,58 +32,70 @@
       "status": "approved"
     },
     {
-      "id": "expo-icon",
+      "id": "app-icon",
       "type": "image",
       "path": "assets/icon.png",
-      "purpose": "App icon (to be replaced with Okere on a royal-blue rounded square)",
-      "source": "create-expo-app default template",
-      "license": "MIT",
-      "status": "placeholder"
+      "purpose": "App icon (inner square of the brand-sheet icon tile)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
     },
     {
-      "id": "expo-android-icon-background",
+      "id": "android-icon-background",
       "type": "image",
       "path": "assets/android-icon-background.png",
-      "purpose": "Android adaptive icon background layer",
-      "source": "create-expo-app default template",
-      "license": "MIT",
-      "status": "placeholder"
+      "purpose": "Adaptive icon background (brand blue)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
     },
     {
-      "id": "expo-android-icon-foreground",
+      "id": "android-icon-foreground",
       "type": "image",
       "path": "assets/android-icon-foreground.png",
-      "purpose": "Android adaptive icon foreground layer",
-      "source": "create-expo-app default template",
-      "license": "MIT",
-      "status": "placeholder"
+      "purpose": "Adaptive icon foreground",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
     },
     {
-      "id": "expo-android-icon-monochrome",
+      "id": "android-icon-monochrome",
       "type": "image",
       "path": "assets/android-icon-monochrome.png",
-      "purpose": "Android themed (monochrome) icon",
-      "source": "create-expo-app default template",
-      "license": "MIT",
-      "status": "placeholder"
+      "purpose": "Themed (monochrome) icon silhouette from Idle state",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
     },
     {
-      "id": "expo-favicon",
+      "id": "favicon",
       "type": "image",
       "path": "assets/favicon.png",
       "purpose": "Web favicon",
-      "source": "create-expo-app default template",
-      "license": "MIT",
-      "status": "placeholder"
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
     },
     {
-      "id": "expo-splash-icon",
+      "id": "splash-icon",
       "type": "image",
       "path": "assets/splash-icon.png",
-      "purpose": "Splash screen icon",
-      "source": "create-expo-app default template",
-      "license": "MIT",
-      "status": "placeholder"
+      "purpose": "Splash screen logo, scaled so the whole logo fits the Android 12+ circular splash mask",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-06",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
     },
     {
       "id": "content-words-practical",
@@ -147,6 +159,149 @@
       "source": "self-made (authored by Okere content agent)",
       "license": "CC0-1.0",
       "status": "draft — owner must review before shipping"
+    },
+    {
+      "id": "okere-idle",
+      "type": "image",
+      "path": "assets/okere/idle.png",
+      "purpose": "Okere idle state sprite (whole-sprite animation in code)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
+    },
+    {
+      "id": "okere-curious",
+      "type": "image",
+      "path": "assets/okere/curious.png",
+      "purpose": "Okere curious state sprite (whole-sprite animation in code)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
+    },
+    {
+      "id": "okere-happy",
+      "type": "image",
+      "path": "assets/okere/happy.png",
+      "purpose": "Okere happy state sprite (whole-sprite animation in code)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
+    },
+    {
+      "id": "okere-encourage",
+      "type": "image",
+      "path": "assets/okere/encourage.png",
+      "purpose": "Okere encourage state sprite (whole-sprite animation in code)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
+    },
+    {
+      "id": "okere-proud",
+      "type": "image",
+      "path": "assets/okere/proud.png",
+      "purpose": "Okere proud state sprite (whole-sprite animation in code)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
+    },
+    {
+      "id": "okere-sleepy",
+      "type": "image",
+      "path": "assets/okere/sleepy.png",
+      "purpose": "Okere sleepy state sprite (whole-sprite animation in code)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
+    },
+    {
+      "id": "okere-thinking",
+      "type": "image",
+      "path": "assets/okere/thinking.png",
+      "purpose": "Okere thinking state sprite (whole-sprite animation in code)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
+    },
+    {
+      "id": "okere-oops",
+      "type": "image",
+      "path": "assets/okere/oops.png",
+      "purpose": "Okere oops state sprite (whole-sprite animation in code)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
+    },
+    {
+      "id": "okere-levelup",
+      "type": "image",
+      "path": "assets/okere/levelup.png",
+      "purpose": "Okere levelup state sprite (whole-sprite animation in code)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
+    },
+    {
+      "id": "okere-dusty",
+      "type": "image",
+      "path": "assets/okere/dusty.png",
+      "purpose": "Okere dusty state sprite (whole-sprite animation in code)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
+    },
+    {
+      "id": "okere-logo",
+      "type": "image",
+      "path": "assets/okere/logo.png",
+      "purpose": "Wordmark with tagline (onboarding)",
+      "source": "cropped from assets/brand/okere-brand-sheet.png by tools/brand/extract.py (no redrawing)",
+      "tool": "tools/brand/extract.py",
+      "date": "2026-12-03",
+      "license": "owner-proprietary",
+      "status": "derived — low-res crop, owner to review; replace with layered production art"
+    },
+    {
+      "id": "icon-streak-flame",
+      "type": "vector (code)",
+      "path": "src/ui/StreakFlame.tsx",
+      "purpose": "Streak flame, in brand palette with the logo's spark lines; lit, grace and out states",
+      "source": "self-made (hand-written SVG paths, rendered with react-native-svg, MIT)",
+      "tool": "hand-written",
+      "date": "2026-12-06",
+      "license": "owner-proprietary",
+      "status": "draft, owner to review"
+    },
+    {
+      "id": "icon-acorn",
+      "type": "vector (code)",
+      "path": "src/ui/Okere.tsx",
+      "purpose": "Acorn count icon, drawn to match the golden acorn in the logo (colours sampled from the brand sheet)",
+      "source": "self-made (hand-written SVG paths, rendered with react-native-svg, MIT)",
+      "tool": "hand-written",
+      "date": "2026-12-07",
+      "license": "owner-proprietary",
+      "status": "draft, owner to review"
     }
   ]
 }
