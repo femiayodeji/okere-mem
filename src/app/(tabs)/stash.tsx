@@ -51,7 +51,9 @@ export default function StashScreen() {
               <Text variant="bodyBold">
                 {ready.length} ready to review
               </Text>
-              <Text variant="small">Recall them from memory to polish them up. About a minute each.</Text>
+              <Text variant="small">
+                {ready.length === 1 ? 'Recall it from memory to polish it up. About a minute.' : 'Recall them from memory to polish them up. About a minute each.'}
+              </Text>
             </View>
           </View>
           <Button label="Review now" onPress={() => router.push({ pathname: '/session', params: { review: '1' } })} />
