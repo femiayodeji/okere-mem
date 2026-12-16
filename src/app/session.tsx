@@ -13,13 +13,15 @@ import { Button, Celebration, InFlow, Okere, ProgressBar, Screen, StreakFlame, T
 
 /** Review then Practice, as one linear flow with a progress bar. */
 export default function Session() {
-  const { extra } = useLocalSearchParams<{ extra?: string }>();
-  const steps = useMemo(() => buildSession(extra === '1'), [extra]);
+  const { extra, review } = useLocalSearchParams<{ extra?: string; review?: string }>();
+  const reviewOnly = review === '1';
+  const steps = useMemo(() => buildSession(extra === '1', reviewOnly), [extra, reviewOnly]);
   const [i, setI] = useState(0);
   const [done, setDone] = useState(false);
 
   const next = () => {
     if (i + 1 < steps.length) return setI(i + 1);
+    if (reviewOnly) return setDone(true);
     const app = useApp.getState();
     app.completeToday();
     const { settings, streak } = useApp.getState();
@@ -28,11 +30,12 @@ export default function Session() {
   };
 
   const leave = () =>
-    Alert.alert('Leave the session?', 'Finished drills are saved. The day counts once Practice is done.', [
+    Alert.alert('Leave the session?', reviewOnly ? 'Finished reviews are saved.' : 'Finished drills are saved. The day counts once Practice is done.', [
       { text: 'Stay', style: 'cancel' },
       { text: 'Leave', style: 'destructive', onPress: () => router.back() },
     ]);
 
+  if (reviewOnly && (done || steps.length === 0)) return <ReviewsDone />;
   if (done) return <DayComplete />;
   const step = steps[i];
   const reviewCount = steps.filter((s) => s.kind === 'review').length;
@@ -81,8 +84,34 @@ function DayComplete() {
           <Celebration active />
         </View>
         <Text variant="title">Day complete!</Text>
-        <StreakFlame view={view} />
+        <StreakFlame view={view} ignite />
         <Text style={{ textAlign: 'center' }}>Stash topped up. Come back tomorrow and we'll see what stuck.</Text>
+      </View>
+    </Screen>
+  );
+}
+
+function ReviewsDone() {
+  const done = useApp((s) => s.streak.lastCompletedDate === toLocalDate(clock.now()));
+  return (
+    <Screen
+      footer={
+        done ? (
+          <Button label="Back to your stash" onPress={() => router.back()} />
+        ) : (
+          <View style={{ gap: space.sm }}>
+            <Button label="On to practice" onPress={() => router.replace('/session')} />
+            <Button kind="ghost" label="Later" onPress={() => router.back()} />
+          </View>
+        )
+      }
+    >
+      <View style={styles.center}>
+        <Okere state="happy" size={170} />
+        <Text variant="title">Stash polished!</Text>
+        <Text style={{ textAlign: 'center' }}>
+          {done ? 'All caught up. Every nut accounted for.' : 'Reviews done. One practice drill and today counts toward your streak.'}
+        </Text>
       </View>
     </Screen>
   );

@@ -1,9 +1,9 @@
-import { useEffect, useId } from 'react';
+import { useEffect, useId, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
-import Animated, { Easing, useAnimatedStyle, useSharedValue, withRepeat, withTiming } from 'react-native-reanimated';
+import Animated, { Easing, useAnimatedStyle, useSharedValue, withRepeat, withSequence, withSpring, withTiming } from 'react-native-reanimated';
 import Svg, { Defs, Ellipse, LinearGradient, Path, Stop } from 'react-native-svg';
 import type { StreakView } from '@/engine';
-import { colors, fonts } from './theme';
+import { colors, fonts, motion } from './theme';
 import { Text } from './Text';
 import { useReduceMotion } from './motion';
 
@@ -15,16 +15,30 @@ const GLOSS = 'M10 30 C9.5 25 12 21.5 13.5 19';
 
 const PALETTE = {
   lit: { top: colors.gold, bottom: colors.orange, coreTop: '#FFE7A3', coreBottom: colors.gold },
-  grace: { top: '#FFE7A3', bottom: colors.gold, coreTop: colors.white, coreBottom: '#FFE7A3' },
   out: { top: colors.line, bottom: '#C9D2DC', coreTop: colors.white, coreBottom: colors.line },
 };
 
-/** Streak flame with a clear grace indicator (two grace pips). */
-export function StreakFlame({ view }: { view: StreakView }) {
+/**
+ * Streak flame with a clear grace indicator (two grace pips). The flame is only lit once
+ * today is done; until then it is grey and the count is muted ("play to light it").
+ * `ignite` starts grey and lights up with a pop (used on the Day complete screen).
+ */
+export function StreakFlame({ view, ignite = false }: { view: StreakView; ignite?: boolean }) {
   const reduce = useReduceMotion();
   const flicker = useSharedValue(0);
-  const lit = view.count > 0;
+  const pop = useSharedValue(1);
+  const [ignited, setIgnited] = useState(!ignite);
+  const lit = view.completedToday && view.count > 0 && ignited;
   const id = useId().replace(/:/g, '');
+  useEffect(() => {
+    if (ignited) return;
+    const t = setTimeout(() => setIgnited(true), reduce ? 0 : 350);
+    return () => clearTimeout(t);
+  }, [ignited, reduce]);
+  useEffect(() => {
+    if (!ignite || !lit || reduce) return;
+    pop.value = withSequence(withTiming(0.6, { duration: 1 }), withSpring(1, motion.spring));
+  }, [ignite, lit, reduce, pop]);
   useEffect(() => {
     if (reduce || !lit) {
       flicker.value = 0;
@@ -33,13 +47,22 @@ export function StreakFlame({ view }: { view: StreakView }) {
     flicker.value = withRepeat(withTiming(1, { duration: 700, easing: Easing.inOut(Easing.quad) }), -1, true);
   }, [reduce, lit, flicker]);
   const flameStyle = useAnimatedStyle(() => ({
-    transform: [{ scaleY: 1 + flicker.value * 0.07 }, { scaleX: 1 - flicker.value * 0.04 }, { skewX: `${(flicker.value - 0.5) * 4}deg` }],
+    transform: [
+      { scale: pop.value },
+      { scaleY: 1 + flicker.value * 0.07 },
+      { scaleX: 1 - flicker.value * 0.04 },
+      { skewX: `${(flicker.value - 0.5) * 4}deg` },
+    ],
   }));
 
-  const p = !lit ? PALETTE.out : view.graceDaysUsed > 0 ? PALETTE.grace : PALETTE.lit;
-  const label = lit
-    ? `${view.count}-day streak${view.graceDaysUsed > 0 ? `, ${view.graceDaysUsed} grace day${view.graceDaysUsed > 1 ? 's' : ''} in use` : ''}`
-    : 'No streak yet';
+  const p = lit ? PALETTE.lit : PALETTE.out;
+  const grace = view.graceDaysUsed > 0 ? `, ${view.graceDaysUsed} grace day${view.graceDaysUsed > 1 ? 's' : ''} in use` : '';
+  const label =
+    view.count === 0
+      ? 'No streak yet'
+      : view.completedToday
+        ? `${view.count}-day streak, today done`
+        : `${view.count}-day streak, not lit yet today${grace}`;
 
   return (
     <View style={styles.wrap} accessible accessibilityLabel={label}>
@@ -70,7 +93,7 @@ export function StreakFlame({ view }: { view: StreakView }) {
         )}
       </View>
       <View>
-        <Text variant="heading">{view.count}</Text>
+        <Text variant="heading" style={lit ? undefined : { color: colors.muted }}>{view.count}</Text>
         <View style={styles.pips}>
           {[0, 1].map((i) => (
             <View

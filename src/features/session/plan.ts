@@ -70,7 +70,11 @@ export function choosePractice(now: Date): PracticeTask {
   return fallback!;
 }
 
-export function buildSession(extra = false): Step[] {
+/**
+ * extra: practice only (after the day is done). reviewOnly: just the due reviews, started
+ * from the Stash screen; it does not complete the day (Practice is still needed for that).
+ */
+export function buildSession(extra = false, reviewOnly = false): Step[] {
   const now = clock.now();
   const { stashes, progress, meta } = useApp.getState();
   const plan = planSession({ stashes, progress, levels: LEVELS, track: 'practical', now });
@@ -80,6 +84,7 @@ export function buildSession(extra = false): Step[] {
         const level = getLevelSafe(stash.levelId);
         return level ? [{ kind: 'review' as const, stash, level }] : [];
       });
+  if (reviewOnly) return steps;
 
   const task = choosePractice(now);
   const level = getLevel(task.levelId);

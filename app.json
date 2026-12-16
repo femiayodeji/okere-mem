@@ -2,7 +2,7 @@
   "expo": {
     "name": "Okere",
     "slug": "okere",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -11,6 +11,7 @@
       "bundleIdentifier": "com.femiayodeji.okere"
     },
     "android": {
+      "versionCode": 2,
       "adaptiveIcon": {
         "backgroundColor": "#0154A5",
         "foregroundImage": "./assets/android-icon-foreground.png",
